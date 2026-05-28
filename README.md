@@ -1,16 +1,38 @@
-## Hi there 👋
+# Hi there 👋 I'm Mohsen Yeganloo
 
-<!--
-**YeganlooMohsen/YeganlooMohsen** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=2CF700&center=true&multiline=true&random=true&width=435&lines=I+m+Devops+Engineer+)](https://git.io/typing-svg)
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Senior DevOps Engineer & Infrastructure Architect
+With over **20 years of experience** in IT operations and infrastructure, I specialize in building scalable, resilient, and automated systems. Currently, I'm leading DevOps teams to optimize delivery pipelines and cloud-native architectures.
+
+---
+
+### 🔭 Currently Working On
+* **Gold Price Extraction Project:** Architecting a scalable data extraction system managed by a specialized DevOps team.
+* **Infrastructure Automation:** Refining IaaS and PaaS solutions using **Terraform** and **Ansible**.
+
+### 🌱 Learning & Evolution
+* **Advanced Python for DevOps:** Mastering automation, API integration, and custom tooling beyond basic scripting.
+* **Cloud Native Ecosystem:** Deep diving into advanced Kubernetes patterns and Service Mesh.
+* **Observability:** Implementing comprehensive monitoring stacks with **Promtail, Loki, and Tempo**.
+
+### ⚡ Technical Toolbox
+* **Orchestration:** Kubernetes, Docker Swarm.
+* **IaC / Automation:** Terraform, Ansible, GitLab CI/CD, Jenkins.
+* **Virtualization:** VMware (vCenter, NSX, VDI).
+* **Networking:** Cisco, MikroTik, Fortigate, HAProxy.
+* **High Availability:** Galera, Redis Sentinel, Percona.
+
+### 💬 Ask Me About
+* How to scale infrastructure from zero to **250+ VMs**.
+* Optimizing CI/CD pipelines to boost deployment speed by **30%**.
+* Managing complex networks for **550+ users** across multiple locations.
+
+### 📫 How to Reach Me
+* **LinkedIn:** [linkedin.com/in/mohsen-yeganloo-66b91286](https://linkedin.com/in/mohsen-yeganloo-66b91286)
+* **Email:** yeganloo@gmail.com
+* **Location:** Tehran, Iran (Open to Relocation)
+
+---
+*"Automating the world, one pipeline at a time."*
